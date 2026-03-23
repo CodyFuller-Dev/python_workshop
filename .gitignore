@@ -1,0 +1,5 @@
+**/build/
+**/dist/
+**/*.spec
+**/machine_logs/
+.DS_Store
